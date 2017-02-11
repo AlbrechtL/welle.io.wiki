@@ -1,5 +1,3 @@
-Open Tasks
-===
 The following list shows the open tasks in welle.io. If you like take a task, fork welle.io and send me a pull request.
 
 GUI
