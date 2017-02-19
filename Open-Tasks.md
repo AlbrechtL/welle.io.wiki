@@ -19,7 +19,7 @@ The default rtlsdrs auto gain performance is very bad for strong signals. This c
 
 Back-end
 ---
-* Remove GUI_3 ifdefs
+* ~~Remove GUI_3 ifdefs~~ [done 20170219]
 * Remove warnings
 * ~~Remove portaudio and use QAudioOutput instead~~ [done 20170216]
 * Move dablins PAD decoder sources from the gui folder direct to backend/data
