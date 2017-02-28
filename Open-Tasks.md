@@ -16,6 +16,8 @@ The default rtlsdrs auto gain performance is very bad for strong signals. This c
 * Add airspy from qt-dab and remove QT widgets
 * Implement a more generic interface to configure the input devices (some input devices need configuration that other don't need)
 * Implement an auto select of found input device (a user should not set the input device, its easier for all)
+* Add support for SoapySDR! https://github.com/pothosware/SoapySDR/wiki
+* Add airspy support
 
 Back-end
 ---
