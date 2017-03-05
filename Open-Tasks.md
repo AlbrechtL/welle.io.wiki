@@ -15,7 +15,7 @@ Input device
 The default rtlsdrs auto gain performance is very bad for strong signals. This can result in a overload of the RF part and thus bad ADC values.
 * ~~Add airspy from qt-dab and remove QT widgets~~ [done 20170228]
 * ~~Implement a more generic interface to configure the input devices (some input devices need configuration that other don't need)~~ [Can be done with type casting 20170228]
-* Implement an auto select of found input device (a user should not set the input device, its easier for all)
+* ~~Implement an auto select of found input device (a user should not set the input device, its easier for all)~~ [done 20170304]
 * Add support for SoapySDR! https://github.com/pothosware/SoapySDR/wiki
 
 Back-end
