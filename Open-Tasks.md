@@ -6,6 +6,7 @@ GUI
 * Add manual channel setting
 * Improve responsive design
 * Refractor gui.cpp (a more clean code is needed)
+* Filter (e.g. running average) the spectrum viewer
 
 Input device
 ---
