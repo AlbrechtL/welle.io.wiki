@@ -31,6 +31,7 @@ Back-end
 * ~~Remove portaudio and use QAudioOutput instead~~ [done 20170216]
 * ~~Move dablins PAD decoder sources from the gui folder direct to backend/data~~ [done 20170228]
 * ~~Remove dab-rpis PAD decoder because it's buggy~~ [done 20170228]
+* Improve channel scan (https://github.com/AlbrechtL/welle.io/issues/16)
 * Maybe use more code from dablin (https://github.com/Opendigitalradio/dablin)
 * Improve DAB null frame detection (time synchronization)  
 The current algorithm detects null frames even if there is no signal.
