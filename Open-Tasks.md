@@ -4,6 +4,7 @@ General
 ------
  * Create an Ubuntu Snap (https://www.ubuntu.com/desktop/snappy)
  * Create an Android build
+ * Create OSX build
 
 GUI
 ---
