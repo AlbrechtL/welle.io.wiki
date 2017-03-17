@@ -13,6 +13,7 @@ GUI
 * Improve responsive design
 * Refractor gui.cpp (a more clean code is needed)
 * Filter (e.g. running average) the spectrum viewer
+* Display of CIR and TII in the expert mode
 
 Input device
 ---
