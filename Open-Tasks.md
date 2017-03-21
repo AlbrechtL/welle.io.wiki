@@ -14,6 +14,7 @@ GUI
 * Refractor gui.cpp (a more clean code is needed)
 * Filter (e.g. running average) the spectrum viewer
 * Display of CIR and TII in the expert mode
+* Display of MER (There is an example in gr-dab that can calculate MER, but it gives a value in % and not in dB.)
 
 Input device
 ---
