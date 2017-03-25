@@ -21,7 +21,7 @@ Input device
 ---
 - [x] Make rawfiles configurable by command line
 - [x] Rename dabstick to rtlsdr
-- [ ] Implement a SNR based auto gain for rtlsdr  
+- [x] Implement a new auto gain for rtlsdr  
 The default rtlsdrs auto gain performance is very bad for strong signals. This can result in a overload of the RF part and thus bad ADC values.
 - [x] Add airspy from qt-dab and remove QT widgets
 - [x] Implement a more generic interface to configure the input devices (some input devices need configuration that other don't need)
