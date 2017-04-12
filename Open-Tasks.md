@@ -4,18 +4,19 @@ General
 ------
 - [ ] Create an Ubuntu Snap (https://www.ubuntu.com/desktop/snappy)
 - [ ] Create an Android build
-- [ ] Create OSX build
-- [ ] Create [AppImage](http://appimage.org/)
+- [x] Create OSX build
+- [x] Create [AppImage](http://appimage.org/)
 
 GUI
 ---
 - [ ] Translate GUI into other languages
 - [ ] Add manual channel setting
 - [ ] Improve responsive design
-- [ ] Refractor gui.cpp (a more clean code is needed)
+- [x] Refractor gui.cpp (a more clean code is needed)
 - [x] Filter (e.g. running average) the spectrum viewer
 - [ ] Display of CIR and TII in the expert mode
 - [ ] Display of MER (There is an example in gr-dab that can calculate MER, but it gives a value in % and not in dB.)
+- [ ] Display of the AAC profile in expert mode (https://github.com/AlbrechtL/welle.io/issues/48)
 
 Input device
 ---
@@ -36,7 +37,7 @@ Back-end
 - [x] Remove portaudio and use QAudioOutput instead
 - [x] Move dablins PAD decoder sources from the gui folder direct to backend/data
 - [x] Remove dab-rpis PAD decoder because it's buggy
-- [ ] Improve channel scan (https://github.com/AlbrechtL/welle.io/issues/16)
+- [x] Improve channel scan (https://github.com/AlbrechtL/welle.io/issues/16)
 - [ ] Maybe use more code from dablin (https://github.com/Opendigitalradio/dablin)
 - [ ] Improve DAB null frame detection (time synchronization)  
 The current algorithm detects null frames even if there is no signal.
