@@ -17,6 +17,7 @@ GUI
 - [ ] Display of CIR and TII in the expert mode
 - [ ] Display of MER (There is an example in gr-dab that can calculate MER, but it gives a value in % and not in dB.)
 - [ ] Display of the AAC profile in expert mode (https://github.com/AlbrechtL/welle.io/issues/48)
+- [ ] Show IQ constellation chart in expert mode (https://github.com/AlbrechtL/welle.io/issues/28)
 
 Input device
 ---
