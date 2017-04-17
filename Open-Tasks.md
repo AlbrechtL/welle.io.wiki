@@ -40,7 +40,7 @@ Back-end
 - [x] Move dablins PAD decoder sources from the gui folder direct to backend/data
 - [x] Remove dab-rpis PAD decoder because it's buggy
 - [x] Improve channel scan (https://github.com/AlbrechtL/welle.io/issues/16)
-- [ ] Maybe use more code from dablin (https://github.com/Opendigitalradio/dablin)
+- [ ] Maybe use more code from [dablin](https://github.com/Opendigitalradio/dablin) (https://github.com/AlbrechtL/welle.io/issues/8)
 - [ ] Improve DAB null frame detection (time synchronization)  
 The current algorithm detects null frames even if there is no signal.
 - [ ] Improve DAB frequency shift detection (frequency synchronization)  
