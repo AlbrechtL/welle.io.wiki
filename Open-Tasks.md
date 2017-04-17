@@ -6,7 +6,7 @@ General
 - [ ] Create an Android build
 - [x] Create OSX build
 - [x] Create [AppImage](http://appimage.org/)
-- [ ] Add something to auto play a station
+- [ ] Add something to auto play a station (https://github.com/AlbrechtL/welle.io/issues/37)
 
 GUI
 ---
