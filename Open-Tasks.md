@@ -9,7 +9,7 @@ General
 
 GUI
 ---
-- [ ] Translate GUI into other languages
+- [x] Translate GUI into other languages
 - [ ] Add manual channel setting
 - [ ] Improve responsive design
 - [x] Refractor gui.cpp (a more clean code is needed)
