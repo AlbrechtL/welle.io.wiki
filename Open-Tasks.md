@@ -3,7 +3,7 @@ The following list shows the open tasks in welle.io. If you like take a task, fo
 General
 ------
 - [ ] Create an Ubuntu Snap (https://www.ubuntu.com/desktop/snappy)
-- [ ] Create an Android build
+- [x] Create an Android build
 - [ ] Create macOS installer (https://github.com/AlbrechtL/welle.io/issues/54)
 - [ ] Add something to auto play a station (https://github.com/AlbrechtL/welle.io/issues/37)
 - [ ] Add a volume slider (https://github.com/AlbrechtL/welle.io/issues/57)
@@ -29,3 +29,4 @@ Back-end
 The current algorithm detects null frames even if there is no signal.
 - [ ] Improve DAB frequency shift detection (frequency synchronization)  
 The current algorithm calculates sometime the wrong frequency shift
+- [ ] Add dynamically detecting of input devices (https://github.com/AlbrechtL/welle.io/issues/71)
