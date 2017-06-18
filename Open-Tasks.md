@@ -5,8 +5,6 @@ General
 - [ ] Create an Ubuntu Snap (https://www.ubuntu.com/desktop/snappy)
 - [x] Create an Android build
 - [ ] Create macOS installer (https://github.com/AlbrechtL/welle.io/issues/54)
-- [ ] Add something to auto play a station (https://github.com/AlbrechtL/welle.io/issues/37)
-- [ ] Add a volume slider (https://github.com/AlbrechtL/welle.io/issues/57)
 
 GUI
 ---
@@ -17,6 +15,7 @@ GUI
 - [ ] Display of MER (There is an example in gr-dab that can calculate MER, but it gives a value in % and not in dB.)
 - [ ] Display of the AAC profile in expert mode (https://github.com/AlbrechtL/welle.io/issues/48)
 - [ ] Show IQ constellation chart in expert mode (https://github.com/AlbrechtL/welle.io/issues/28)
+- [ ] Add a volume slider (https://github.com/AlbrechtL/welle.io/issues/57)
 
 Input device
 ---
@@ -30,3 +29,5 @@ The current algorithm detects null frames even if there is no signal.
 - [ ] Improve DAB frequency shift detection (frequency synchronization)  
 The current algorithm calculates sometime the wrong frequency shift
 - [ ] Add dynamically detecting of input devices (https://github.com/AlbrechtL/welle.io/issues/71)
+- [ ] Add something to auto play a station (https://github.com/AlbrechtL/welle.io/issues/37)
+- [ ] Implement a faster channel scan (https://github.com/AlbrechtL/welle.io/issues/87)
