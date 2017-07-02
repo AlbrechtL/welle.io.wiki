@@ -3,13 +3,12 @@ The following list shows the open tasks in welle.io. If you like take a task, fo
 General
 ------
 - [ ] Create an Ubuntu Snap (https://www.ubuntu.com/desktop/snappy)
-- [x] Create an Android build
 - [ ] Create macOS installer (https://github.com/AlbrechtL/welle.io/issues/54)
 
 GUI
 ---
 - [ ] Translate GUI into other languages
-- [ ] Add manual channel setting
+- [x] Add manual channel setting
 - [ ] Improve responsive design
 - [ ] Display of CIR and TII in the expert mode
 - [ ] Display of MER (There is an example in gr-dab that can calculate MER, but it gives a value in % and not in dB.)
@@ -20,6 +19,7 @@ GUI
 Input device
 ---
 - [ ] Make SoapySDR input usable for other devices than LimeSDR (needs antenna setting to be user-settable)
+- [ ] Support for more than one device (https://github.com/AlbrechtL/welle.io/issues/95)
 
 Back-end
 ---
