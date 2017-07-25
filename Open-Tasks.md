@@ -15,6 +15,7 @@ GUI
 - [ ] Display of the AAC profile in expert mode (https://github.com/AlbrechtL/welle.io/issues/48)
 - [ ] Show IQ constellation chart in expert mode (https://github.com/AlbrechtL/welle.io/issues/28)
 - [ ] Add a volume slider (https://github.com/AlbrechtL/welle.io/issues/57)
+- [ ] Display of ensemble name, protection level and walking graph (https://github.com/AlbrechtL/welle.io/issues/97)
 
 Input device
 ---
