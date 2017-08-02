@@ -16,6 +16,7 @@ GUI
 - [ ] Show IQ constellation chart in expert mode (https://github.com/AlbrechtL/welle.io/issues/28)
 - [ ] Add a volume slider (https://github.com/AlbrechtL/welle.io/issues/57)
 - [ ] Display of ensemble name, protection level and walking graph (https://github.com/AlbrechtL/welle.io/issues/97)
+- [ ] Possibly to share/save pictures (https://github.com/AlbrechtL/welle.io/issues/105)
 
 Input device
 ---
