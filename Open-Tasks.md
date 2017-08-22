@@ -5,6 +5,7 @@ General
 - [ ] Create an Ubuntu Snap (https://www.ubuntu.com/desktop/snappy)
 - [ ] Create macOS installer (https://github.com/AlbrechtL/welle.io/issues/54)
 - [ ] Add a command line options to set the application priority (https://github.com/AlbrechtL/welle.io/issues/121)
+- [ ] Add FM support (https://github.com/AlbrechtL/welle.io/issues/122)
 
 GUI
 ---
