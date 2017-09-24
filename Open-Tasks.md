@@ -24,6 +24,7 @@ GUI
 Input device
 ---
 - [ ] Make SoapySDR input usable for other devices than LimeSDR (needs antenna setting to be user-settable)
+- [ ] Make SoapySDR input available under Windows (https://github.com/AlbrechtL/welle.io/issues/138)
 - [ ] Support for more than one device (https://github.com/AlbrechtL/welle.io/issues/95)
 
 Back-end
