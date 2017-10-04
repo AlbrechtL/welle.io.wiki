@@ -20,6 +20,7 @@ GUI
 - [ ] Display of ensemble name, protection level and walking graph (https://github.com/AlbrechtL/welle.io/issues/97)
 - [ ] Possibly to share/save pictures (https://github.com/AlbrechtL/welle.io/issues/105)
 - [ ] Save and restore windows split size (https://forum.welle.io/discussion/15/dls-and-properties-of-window)
+- [ ] Add favorites (https://forum.welle.io/discussion/16/favoriten-speicher German only)
 
 Input device
 ---
