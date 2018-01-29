@@ -18,8 +18,8 @@ GUI
 - [ ] Show IQ constellation chart in expert mode (https://github.com/AlbrechtL/welle.io/issues/28)
 - [ ] Add a volume slider (https://github.com/AlbrechtL/welle.io/issues/57)
 - [ ] Display of ensemble name, protection level and walking graph (https://github.com/AlbrechtL/welle.io/issues/97)
-- [x] Possibly to share/save pictures (https://github.com/AlbrechtL/welle.io/issues/105)
-- [ ] Save and restore windows split size (https://forum.welle.io/discussion/15/dls-and-properties-of-window)
+- [ ] Possibly to share/save pictures (https://github.com/AlbrechtL/welle.io/issues/105)
+- [x] Save and restore windows split size (https://forum.welle.io/discussion/15/dls-and-properties-of-window)
 - [ ] Add favorites (https://forum.welle.io/discussion/16/favoriten-speicher German only)
 - [ ] Add a mute button (https://forum.welle.io/discussion/comment/74#Comment_74)
 - [ ] Add TII data decoding (https://forum.welle.io/discussion/comment/123/#Comment_123 German only)
@@ -29,6 +29,7 @@ Input device
 - [ ] Make SoapySDR input usable for other devices than LimeSDR (needs antenna setting to be user-settable)
 - [ ] Make SoapySDR input available under Windows (https://github.com/AlbrechtL/welle.io/issues/138)
 - [ ] Support for more than one device (https://github.com/AlbrechtL/welle.io/issues/95)
+- [ ] Add a gain hysteresis for rtl-sdr AGC (https://github.com/AlbrechtL/welle.io/issues/74)
 
 Back-end
 ---
