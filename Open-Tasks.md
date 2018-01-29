@@ -9,7 +9,7 @@ General
 
 GUI
 ---
-- [ ] Translate GUI into other languages
+- [x] Translate GUI into other languages
 - [x] Add manual channel setting
 - [ ] Improve responsive design
 - [ ] Display of CIR and TII in the expert mode
@@ -23,7 +23,7 @@ GUI
 - [ ] Add favorites (https://forum.welle.io/discussion/16/favoriten-speicher German only)
 - [ ] Add a mute button (https://forum.welle.io/discussion/comment/74#Comment_74)
 - [ ] Add TII data decoding (https://forum.welle.io/discussion/comment/123/#Comment_123 German only)
-
+- [ ] Improve the signal strength bars (https://github.com/AlbrechtL/welle.io/issues/180)
 Input device
 ---
 - [ ] Make SoapySDR input usable for other devices than LimeSDR (needs antenna setting to be user-settable)
