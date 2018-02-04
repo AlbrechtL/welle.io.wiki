@@ -6,6 +6,7 @@ General
 - [ ] Create macOS installer (https://github.com/AlbrechtL/welle.io/issues/54)
 - [ ] Add a command line options to set the application priority (https://github.com/AlbrechtL/welle.io/issues/121)
 - [ ] Add FM support (https://github.com/AlbrechtL/welle.io/issues/122)
+- [ ] Add DVB-C and DVB-S support (https://github.com/AlbrechtL/welle.io/issues/192)
 - [ ] Add a Android F-Droid entry (https://github.com/AlbrechtL/welle.io/issues/185)
 
 GUI
