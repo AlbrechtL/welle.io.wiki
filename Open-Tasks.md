@@ -34,6 +34,7 @@ Input device
 - [ ] Make SoapySDR input available under Windows (https://github.com/AlbrechtL/welle.io/issues/138)
 - [ ] Support for more than one device (https://github.com/AlbrechtL/welle.io/issues/95)
 - [ ] Add a gain hysteresis for rtl-sdr AGC (https://github.com/AlbrechtL/welle.io/issues/74)
+- [ ] Make rtl-tcp IP address and port changeable in GUI (https://github.com/AlbrechtL/welle.io/issues/187)
 
 Back-end
 ---
