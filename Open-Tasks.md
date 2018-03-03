@@ -38,6 +38,7 @@ Input device
 - [ ] [rtl-sdr] Support multiple devices (https://github.com/AlbrechtL/welle.io/issues/95, https://github.com/AlbrechtL/welle.io/issues/177)
 - [ ] [rtl-sdr] Add a gain hysteresis for AGC (https://github.com/AlbrechtL/welle.io/issues/74)
 - [ ] [rtl-tcp] Make IP address and port changeable in GUI (https://github.com/AlbrechtL/welle.io/issues/187)
+- [ ] [airspy] Optimize IQ value handling (https://github.com/AlbrechtL/welle.io/issues/25)
 
 Back-end
 ---
