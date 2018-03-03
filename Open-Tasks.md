@@ -33,12 +33,11 @@ GUI
 
 Input device
 ---
-- [ ] Make SoapySDR input usable for other devices than LimeSDR (needs antenna setting to be user-settable)
-- [ ] Make SoapySDR input available under Windows (https://github.com/AlbrechtL/welle.io/issues/138)
-- [ ] Support for more than one device (https://github.com/AlbrechtL/welle.io/issues/95)
-- [ ] Add a gain hysteresis for rtl-sdr AGC (https://github.com/AlbrechtL/welle.io/issues/74)
-- [ ] Make rtl-tcp IP address and port changeable in GUI (https://github.com/AlbrechtL/welle.io/issues/187)
-- [ ] Support multiple rtl-sdr devices (https://github.com/AlbrechtL/welle.io/issues/177).
+- [ ] [SoapySDR] Make input usable for other devices than LimeSDR (needs antenna setting to be user-settable)
+- [ ] [SoapySDR] Make input available under Windows (https://github.com/AlbrechtL/welle.io/issues/138)
+- [ ] [rtl-sdr] Support multiple devices (https://github.com/AlbrechtL/welle.io/issues/95, https://github.com/AlbrechtL/welle.io/issues/177)
+- [ ] [rtl-sdr] Add a gain hysteresis for AGC (https://github.com/AlbrechtL/welle.io/issues/74)
+- [ ] [rtl-tcp] Make IP address and port changeable in GUI (https://github.com/AlbrechtL/welle.io/issues/187)
 
 Back-end
 ---
