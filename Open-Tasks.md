@@ -1,5 +1,11 @@
 The following list shows the open tasks in welle.io. If you like take a task, fork welle.io and send me a pull request.
 
+Currently ongoing
+-----------------
+
+- [x] Better separation between GUI and backend. Removal of QT from the backend. Write a frontend without QT that permit writing automated tests. See https://github.com/mpbraendli/welle.io/tree/removeQtFromBackend and the corresponding [TODO list](https://github.com/mpbraendli/welle.io/blob/removeQtFromBackend/TODO)
+
+
 General
 ------
 - [ ] Create an Ubuntu Snap (https://www.ubuntu.com/desktop/snappy)
