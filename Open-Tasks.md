@@ -57,3 +57,4 @@ The current algorithm calculates sometime the wrong frequency shift
 - [ ] Add something to auto play a station (https://github.com/AlbrechtL/welle.io/issues/37)
 - [ ] Implement a faster channel scan (https://github.com/AlbrechtL/welle.io/issues/87)
 - [ ] Add support for packet data slide show (https://github.com/AlbrechtL/welle.io/issues/171)
+- [ ] Add support for service linking and frequency information (https://forum.welle.io/discussion/comment/222, German only)
