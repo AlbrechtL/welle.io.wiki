@@ -3,6 +3,8 @@ The following list shows the open tasks in welle.io. If you like take a task, fo
 Currently ongoing
 -----------------
 
+- All the tasks in the [next project](https://github.com/AlbrechtL/welle.io/projects/1)
+
 - [x] Better separation between GUI and backend. Removal of QT from the backend. Write a frontend without QT that permit writing automated tests. See https://github.com/mpbraendli/welle.io/tree/removeQtFromBackend and the corresponding [TODO list](https://github.com/mpbraendli/welle.io/blob/removeQtFromBackend/TODO)
 
 
@@ -20,10 +22,11 @@ GUI
 - [x] Translate GUI into other languages
 - [x] Add manual channel setting
 - [ ] Improve responsive design
-- [ ] Display of CIR and TII in the expert mode
+- [x] Display of CIR
+- [ ] Improve TII decoding and present in the expert view
 - [ ] Display of MER (There is an example in gr-dab that can calculate MER, but it gives a value in % and not in dB.)
 - [ ] Display of the AAC profile in expert mode (https://github.com/AlbrechtL/welle.io/issues/48)
-- [ ] Show IQ constellation chart in expert mode (https://github.com/AlbrechtL/welle.io/issues/28)
+- [x] Show IQ constellation chart in expert mode (https://github.com/AlbrechtL/welle.io/issues/28)
 - [ ] Add a volume slider (https://github.com/AlbrechtL/welle.io/issues/57)
 - [ ] Add a mute button (https://forum.welle.io/discussion/comment/74#Comment_74)
 - [ ] Add a stop/play button (https://forum.welle.io/discussion/46/play-und-stop-button German only)
@@ -39,7 +42,7 @@ GUI
 
 Input device
 ---
-- [ ] [SoapySDR] Make input usable for other devices than LimeSDR (needs antenna setting to be user-settable)
+- [x] [SoapySDR] Make input usable for other devices than LimeSDR (needs antenna setting to be user-settable)
 - [ ] [SoapySDR] Make input available under Windows (https://github.com/AlbrechtL/welle.io/issues/138)
 - [ ] [rtl-sdr] Support multiple devices (https://github.com/AlbrechtL/welle.io/issues/95, https://github.com/AlbrechtL/welle.io/issues/177)
 - [ ] [rtl-sdr] Add a gain hysteresis for AGC (https://github.com/AlbrechtL/welle.io/issues/74)
