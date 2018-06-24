@@ -39,6 +39,7 @@ GUI
 - [ ] Improve the signal strength bars (https://github.com/AlbrechtL/welle.io/issues/180)
 - [ ] Add Windows system tray icon (https://forum.welle.io/discussion/45/windows-welle-io-in-den-system-tray-minimieren German only) 
 - [ ] Add display of technical data (used CU, protection level, IDs etc.) (https://github.com/AlbrechtL/welle.io/issues/210)
+- [ ] Add MPRIS support (https://github.com/AlbrechtL/welle.io/issues/265)
 
 Input device
 ---
