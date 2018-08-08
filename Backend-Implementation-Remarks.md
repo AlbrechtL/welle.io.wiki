@@ -21,6 +21,12 @@ The backend can detect and identify the TII signal in the NULL symbol. Since thi
 
 When enabled, the Qt GUI will print it out to the console using `qDebug`.
 
+**What does the km stand for?**
+
+km is calculated from the delay, which is measured in samples. One sample is 1/2048000 seconds. However, the measurement itself is not robust yet, and I've noticed it was wrong in many cases. What's also missing is a good criterion to decide how good a measurement is. If you look at the error, you'll see that the value is more or less the same for all entries. And sometimes you get loads of inexisting comb/pattern pairs.
+
+Also, keep in mind it is not an absolute distance measurement! It is a relative measurement of time between several transmitters, converted to it's equivalent in distance. The receiver doesn't know where the transmitters are.
+
 ## Coarse Frequency Corrector
 `bool disable_coarse_corrector`
 
