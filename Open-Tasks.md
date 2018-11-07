@@ -28,7 +28,7 @@ GUI
 - [ ] Display of the AAC profile in expert mode (https://github.com/AlbrechtL/welle.io/issues/48)
 - [x] Show IQ constellation chart in expert mode (https://github.com/AlbrechtL/welle.io/issues/28)
 - [ ] Add a volume slider (https://github.com/AlbrechtL/welle.io/issues/57)
-- [ ] Add a mute button (https://forum.welle.io/discussion/comment/74#Comment_74)
+- [X] Add a mute button (https://forum.welle.io/discussion/comment/74#Comment_74)
 - [ ] Add a stop/play button (https://forum.welle.io/discussion/46/play-und-stop-button German only)
 - [ ] Display of ensemble name, protection level and walking graph (https://github.com/AlbrechtL/welle.io/issues/97)
 - [ ] Possibly to share/save pictures (https://github.com/AlbrechtL/welle.io/issues/105)
