@@ -9,5 +9,5 @@ Are you not a programmer, you can contribute to the project by translating welle
 * [[Website]]  
 The welle.io website is hosted via GitHub pages and you are welcome to create pull requests.
 * Flatpak   
-You can find the flatpak repo here: https://github.com/flathub/io.welle.welle-gui.git
+You can find the flatpak repo here: https://github.com/flathub/io.welle.welle-gui
 * [[Code Conventions]]
